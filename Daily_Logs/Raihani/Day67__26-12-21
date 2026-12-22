@@ -1,0 +1,39 @@
+ddday 67??
+
+oh man, i could barely go to robotics meeting
+health wise already not up to it, but i had
+to do something with my CS teacher so i just
+left
+
+was tryna ssh into raspi, but my damn ethernet
+drivers didnt work goddamn t2 security chip
+on macs pmo
+
+so i brought it home and worked on it, adjusted
+exposure, metering, and auto-evaluation cuz too
+much light was getting into the camera it was
+just straight white
+
+then, since we've never been able to connect
+to it properly while its at the window, i wrote
+up a python script (fricking kill me) to safely
+copy frames and timelapses from raspi to usbdrive,
+kill all proccesses, then unmount it.
+
+i made it pretty sophisticated so nothing is
+corrupted or messes up, told cron to execute
+it at 3:35 pm
+
+yeah thats that, now we can view results without
+any form of network, hopefully, i have backup
+plan tho
+
+yeah then i did some boring ahh hw
+
+mandler is back, hes lowkey chilling, and 
+brian is cooked cuz he has ranked speakers 
+near him and hes just a cute little pikmin
+
+im tired, and hungry, cant eat properly
+
+well, goodnight
