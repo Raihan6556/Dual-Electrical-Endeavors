@@ -1,0 +1,108 @@
+day 69 i love you
+
+here is a goofy explanation of whats going 
+on cuz faizaan asked me:
+
+Mr. Mykolyk loves the crane out the window, if
+only we could record and view what happens outside
+everyday?? We need a timelapse setup!!
+
+so we were given raspbery pis and i bought a 
+camera module, we cadded custom parts to house
+the camera, protect pi, include metal standoffs
+in design, and very importantly - include fans
+above SoC to cool it down, since we are running
+pi several days on end, with plans to leave it
+running longer than that.
+
+this is hard because access to hardware, and
+hardware itself is kinda shit. female CSI port
+on the raspi is slightly broken, slight tugs or
+vibration from moving around has been known to
+disconnect the camera, no easy way to tell if
+camera is connected without running a command
+or viewing it. We have future plans to deal
+with this, mentioning later.
+
+The worst part is connecting to raspi while
+in school, we've tried so many times and many
+approaches but always failed because of school
+network restrictions. take it home and fix it,
+find out it doesnt work, have to take it home
+again, then back then again. much time lost in
+between.
+
+Ella and I have also been pretty damn sick,
+hindering us further
+
+connection impossible at school, so we had to
+use cron (search it up, linux kernel term)
+to automate running scripts for us at times,
+or time intervals, works great, if pi is
+connected...
+
+well now youve finally taken a picture, but
+our camera is shit, so its blindingly white
+and JUST white, cant really change capture
+settings based on window light, because we
+cannot connect there, and light fluctuates
+all the time, well fuck what do you do
+
+so im trying to develop a way for us to view 
+.jpg and .mp4 taken by pi, without connecting
+to it, my solution was a script that copies
+contents of the folder with what we need, to
+drive
+
+it worked when i tested it, but it appears
+that something with cron may be annoyingly
+messed up, kinda my fault, i told it to append
+the output of the script to a log file using
+stderr and stdout but i think i did it wrong
+do it doesnt like to work
+
+so im gonna try to fix that cron thing, if it
+fails, we execute scripts FROM the usb drive.
+
+in the midst, hella work to do...
+
+in the future, we want to use an LED to
+show if camera connected, and a photodiode
+(measures light in simple terms, not really 
+how it works) that will adjust the camera
+exposure and lighting based on detected light
+
+yeah thats most of what i have to say, more 
+coming
+
+
+
+as for what actually happened today, 
+
+uhh no sleep, all classes lowkey gave work but
+mandler was fun
+
+Mr hanna was lowkey jacking my reindeer hat
+today
+
+tried connecting to pi again through elaborate
+methods, failed.. school IT blocks everything
+
+Mr. Mykolyk gave Ella and I his 2005 classic 30GB
+ipod for us to mess around with, i think at least,
+i cannot believe he entrusted us to something so
+personal?? We went to K-Town to celebrate recent
+sucesses, enjoyed some korean-fried-chicken
+and listed to Nine Inch Nails through the ipod,
+it was super fun i had a great time.
+
+she took it with her for the initial time being,
+but it is dead and we are thinking abt what to
+do, be super safe and leave it dead, or
+use a charging block with same voltage and
+amperage as ipod charger
+
+then i got home and grinded jailbreak
+
+mcuh to do tmr, planning and productivity
+awaits!!
